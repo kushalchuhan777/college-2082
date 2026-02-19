@@ -1,0 +1,308 @@
+/* *{
+  font-family: 'Times New Roman', Times, serif;
+} */
+*{
+  padding: 0;
+  margin: 0;
+}
+
+
+
+/* #hlo{
+    text-align: center;
+    text-decoration: blue underline;
+} */
+/* a{
+  text-decoration: none;
+}
+#hi{
+  font-weight: normal;
+}
+#hii{
+  font-weight: bold;
+}
+#hiii{
+  font-weight: lighter;
+} */
+ /* #one{
+  font-size: 25px;
+  line-height: 50px;
+  text-transform: capitalize ;
+
+ }
+ #three{
+  font-size: 20px;
+ } */
+/* h1{
+  text-align: center;
+  text-transform: capitalize;
+}
+#outer{
+  font-size: 25px;
+}
+#inner{
+  font-size: 10px;
+} */
+ /* div{
+  border: 2px solid red;
+  height: 100px;
+  width: 100px;
+  text-align: center;
+  border-radius: 10%;
+ } */
+  /* div{
+    border: 2px double red;
+    height: 100px;
+    width: 100px;
+    border-radius: 20%;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+   
+
+  } */
+   /* #bar{
+    background-color: black;
+    height: 35px;
+  }
+  a{
+    color: white;
+    margin-right: 50px;
+    text-decoration: none;
+  }
+  button{
+    background-color: rgb(255, 255, 0);
+    color: blue;
+  }  */
+   /* div{
+    background-color: blue;
+    display: inline;
+ 
+   }
+   button{
+    display: block;
+   } */
+    /* div{
+      height: 100px;
+      width: 100px;
+      margin: 25px;
+      padding: 25px;
+      display: inline-block;
+
+      
+    }
+    */
+    /* .content_box{
+      height: 100px;
+      width: 100px;
+      border: 2px solid aqua;
+      display: inline-block;
+      margin-top: 60px;
+      margin-right: 60px;
+      border-radius: 10px;
+    }
+    #bar{
+    background-color: black;
+    height: 35px;
+  }
+  a{
+    color: white;
+    margin-right: 200px;
+    text-decoration: none;
+  }
+  button{
+    background-color: rgb(255, 255, 0);
+    color: blue;
+  }
+  footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+  }
+  #content{
+    height: 500px;
+  } */
+   /* #box1 {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    font-size: 10px;
+   }
+   #box2 {
+    height: 50px;
+    background-color: blue;
+    width: 5em;
+    margin-left:20%;
+    font-size: 2em;
+    
+    
+   }
+    */
+    /* div{
+      height: 100px;
+      width: 100px;
+      background-color: aqua;
+      border: 2px solid black;
+      display: inline-block;
+    }
+    #box1{
+      position: relative;
+      top: 50px;
+      left: 50px;
+      background-color: red;
+    }
+    #box3{
+      position: relative;
+      top: 40px;
+      left: 50px;
+    }
+    */
+     /* h1{
+      text-align: center;
+      margin-top:200px;
+    }
+    p{
+      text-align: center;
+      margin-top:2px;
+
+    }
+   
+    .box1{
+      display: inline-block;
+      background-color: aqua;
+      height: 200px;
+      width: 200px;
+      background-image: url(./rajma.jpg);
+      background-position: top;
+      border: 1px solid yellow;
+       transition: all ease 2s;
+       position: absolute;
+       top: 2%;
+       left: 2%;
+       border-radius: 7px;
+       background-size: cover;
+     
+    }
+    .box1:hover{
+      border-radius: 20px;
+      transition: all ease 2s;
+       box-shadow: 2px 3px 4px black ;
+       transform: scale(0.9);
+
+    }
+    .box2{
+       display: inline-block;
+      background-color: aqua;
+      height: 200px;
+      width: 200px;
+      background-image: url(./panir.jpg);
+      background-position: top;
+      border: 1px solid yellow;
+       transition: all ease 2s;
+       position: absolute;
+       top: 2%;
+       left: 20%;
+       border-radius: 7px;
+       background-size: cover;
+    }
+    .box2:hover{
+       border-radius: 20px;
+      transition: all ease 2s;
+       box-shadow: 2px 3px 4px black ;
+       transform: scale(0.9);
+    }
+    .box3{
+      display: inline-block;
+      background-color: aqua;
+      height: 200px;
+      width: 200px;
+      background-image: url(./kabita-darlami-90SXZzJpySc-unsplash.jpg);
+      background-position: top;
+      border: 1px solid yellow;
+       transition: all ease 2s;
+       position: absolute;
+       top: 2%;
+       left: 38%;
+       border-radius: 7px;
+       background-size: cover;
+    }
+    .box3:hover{
+       border-radius: 20px;
+      transition: all ease 2s;
+       box-shadow: 2px 3px 4px black ;
+       transform: scale(0.9);
+
+
+    }
+    .box4{
+      display: inline-block;
+      background-color: aqua;
+      height: 200px;
+      width: 200px;
+      background-image: url(./);
+      background-position: top;
+      border: 1px solid yellow;
+       transition: all ease 2s;
+       position: absolute;
+       top: 2%;
+       left: 56%;
+       border-radius: 7px;
+       background-size: cover;
+    }
+    .box4:hover{
+       border-radius: 20px;
+      transition: all ease 2s;
+       box-shadow: 2px 3px 4px black ;
+       transform: scale(0.9);
+    }  */
+      h1{
+       text-align: center;
+       margin-bottom: 5px;
+       transition: all 0.3s ease;
+      }
+      h1:hover{
+        color: yellow;
+        transform: scale(1.1);
+        text-shadow: 0 0 10px rgba(255, 255, 0, 0.8);
+      }
+      h2{
+        color: yellow;
+        
+      }
+      .menu-section{
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+      }
+      .box1, .box2,.box3,.box4 {
+        background-image: url(./rajma.jpg);
+        background-size: cover;
+        height: 200px;
+        width: 200px;
+        background-position: center;
+        border: 1px solid black;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        transition: all 0.3s ease;
+        
+      }
+      .box2{
+        background-image: url(./panir.jpg);
+        
+      }
+      .box3{
+        background-image: url(./kabita-darlami-90SXZzJpySc-unsplash.jpg);
+      }
+      .box4{
+        background-image: url(./—Pngtree—mutton\ beef\ curry\ isolated\ on_15682936.png);
+        filter: drop-shadow(1px 1px 1px yellow);
+      }
+
+      .box1:hover, .box2:hover, .box3:hover, .box4:hover {
+        transform: scale(1.1) rotate(5deg);
+        box-shadow: 0 0 20px rgba(255, 255, 0, 0.8);
+        border-color: yellow;
+      }
+

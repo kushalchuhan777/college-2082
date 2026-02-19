@@ -1,0 +1,91 @@
+a{
+    text-decoration: none;
+    color: black;
+}
+.navbar{
+    font-family: Calibri;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+.navdiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo a{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+li{
+    list-style: none;
+    display: inline-block;
+   
+}
+li a:hover{
+        color: blue;
+            
+
+}
+li a{
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 25px;
+    
+    
+}
+button{
+    background-color: black;
+    margin-left: 10px;
+    border-radius: 15px;
+    padding: 10px;
+    width: 90px;
+    
+
+}
+button a{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+
+}
+.hero-right{
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    left: -70px;
+    top: -70px;
+    
+  
+   
+}
+#image{
+    height: 300px;
+    background-size: cover;
+    border-radius: 10px;
+}
+.accent{
+    background-color: yellow;
+    padding: 1px 10px;
+    border-radius: 10px;
+    
+    
+}
+h1{
+    line-height: 1.6;
+    position: relative;
+    left: 30px;
+    top: 50px;
+   
+}
+.sub{
+    position: relative;
+    left: 30px;
+    top: 50px;
+}
+.hero{
+    background-color: aqua;
+    height: 200px;
+    border-radius: 10px;
+}

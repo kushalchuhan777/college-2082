@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            list-style-type: none;
+            
+        }
+        .nav-left img{
+            height: 50px;
+        }
+        
+        
+        header nav{
+            display: flex;
+            background-color: #00ffff;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            position: sticky;
+            
+
+        }
+        .nav-right{
+            display: flex;
+            align-items: center;
+        }
+        .nav-right ul{
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-right li{
+            color: white;
+            margin-right: 20px;
+        }
+        .nav-right li a{
+            color: white;
+            text-decoration: none;
+            position: relative;
+        }
+        .nav-right li a::after{
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: white;
+            transition: width 0.3s ease;
+        }
+        .nav-right li a:hover::after{
+            width: 100%;
+        }
+        button{
+            padding: 10px 15px;
+            margin-left: 20px;
+            border-radius: 5px;
+            border: 1px solid black;
+            box-shadow: 0.5px 0.5px 0.5px 0.5px black;
+            font-weight: 600;
+            background-color: white;
+            color: black;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        button:hover{
+            background-color: #00ffff;
+            color: white;
+        }
+        .nav-left{
+            display: flex;
+            align-items: center;
+        }
+        /* a{
+            color: white;
+        } */
+         .section-hero {
+             padding: 100px 0;
+             background-color: #f8f9fa; /* Light background for hero */
+             
+         }
+         .section {
+             display: flex;
+             justify-content: center;
+             align-items: center;
+             max-width: 1200px;
+             margin: 4rem auto;
+             padding: 0 20px;
+         }
+         .grid {
+             display: grid;
+             gap: 80px;
+             align-items: center;
+         }
+         .grid-two-column {
+             grid-template-columns: 1fr 1fr;
+         }
+         .section-hero-data {
+             text-align: left;
+         }
+         .hero-heading {
+             font-size: 3rem;
+             font-weight: bold;
+             color: #333;
+             margin-bottom: 20px;
+             line-height: 1.2;
+         }
+         .highlight {
+             background: linear-gradient(45deg, #ff0000, #0000ff);
+             -webkit-background-clip: text;
+             -webkit-text-fill-color: transparent;
+             background-clip: text;
+             font-weight: bold;
+         }
+         .hero-para {
+             font-size: 1.2rem;
+             color: #666;
+             line-height: 1.6;
+             margin-bottom: 30px;
+         }
+         .section-hero-image {
+             text-align: center;
+             
+         }
+         .hero-image {
+             width: auto;
+             height: 290px;
+             border-radius: 10px;
+             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+             transition: transform 0.3s ease;
+         }
+         .hero-image:hover {
+             transform: scale(1.05);
+         }
+         /* Responsive design */
+         @media (max-width: 768px) {
+             .grid-two-column {
+                 grid-template-columns: 1fr;
+                 text-align: center;
+             }
+             .hero-heading {
+                 font-size: 2rem;
+             }
+             .hero-para {
+                 font-size: 1rem;
+             }
+         }
+         h3{
+            font-weight: 800;
+            color: #000000;
+            
+         }
+         h1{
+      text-align: center;
+      margin-top:200px;
+    }
+    p{
+      text-align: center;
+      margin-top:2px;
+
+    }
+   
+.menu-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 50px 20px;
+    background-color: #f8f9fa;
+}
+
+.menu-section h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.box1, .box2, .box3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    height: 200px;
+    width: 200px;
+    background-position: center;
+    background-size: cover;
+    border: 1px solid yellow;
+    border-radius: 7px;
+    transition: all ease 2s;
+    position: relative;
+    overflow: hidden;
+}
+
+.box1 {
+    background-image: url(./rajma.jpg);
+}
+
+.box2 {
+    background-image: url(./panir.jpg);
+}
+
+.box3 {
+    background-image: url(./kabita-darlami-90SXZzJpySc-unsplash.jpg);
+}
+.box4{
+    background-image: url(./—Pngtree—mutton\ beef\ curry\ isolated\ on_15682936.png);
+}
+.box1:hover, .box2:hover, .box3:hover {
+    border-radius: 20px;
+    box-shadow: 2px 3px 4px black;
+    transform: scale(0.9);
+}
+
+.box1 h1, .box2 h1, .box3 h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    margin-bottom: 10px;
+}
+
+.box1 p, .box2 p, .box3 p {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .menu-section {
+        flex-direction: column;
+        align-items: center;
+    }
+    .box1, .box2, .box3 {
+        width: 80%;
+        max-width: 300px;
+    }
+}
+ 
+         
+         
+
+             
+            
+        
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-left">
+                <img src="./—Pngtree—catering logo_6177529.png" alt="logo">
+                <h3>Panchpokhari catering services</h3>
+            </div>
+            <div class="nav-right">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">about us</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button>Sign in</button>
+                    <button>log in</button>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+   
+        <!-- <section class="container">
+            <div class="right-items">
+                <img src="./open-food-containers.jpg" alt="food">
+                
+            </div>
+            <div class="left-items">
+                <h1>Quality Catering Services in Nepal</h1>
+                <p>Authentic Nepali catering bringing the rich flavors of traditional Nepalese cuisine to your special events, made with fresh ingredients, aromatic spices, and warm hospitality.</p>
+            </div>
+        </section> -->
+        <main>
+            <section class="section-hero section">
+                <div class="container grid grid-two-column">
+                    <div class="section-hero-data">
+                        <h1 class="hero-heading"><span class="highlight">Quality</span> Catering Services in Nepal</h1>
+                        <p class="hero-para">Authentic Nepali catering bringing the rich flavors of traditional Nepalese cuisine to your special events, made with fresh ingredients, aromatic spices, and warm hospitality.</p>
+                    </div>
+                    <div class="section-hero-image">
+                        <img src="./open-food-containers.jpg" alt="food" class="hero-image">
+                    </div>
+                </div>
+            </section>
+<div class="menu-section">
+    <div class="box1">
+        <h1>Rajma pulao</h1>
+        <p>Order now!</p>
+    </div>
+    <div class="box2">
+        <h1>Mator panir</h1>
+        <p>Order now!</p>
+    </div>
+    <div class="box3">
+        <h1>Momo</h1>
+        <p>Order now!</p>
+    </div>
+    <div class="box4">
+       <h2>Mutton curry</h2>
+    </div>
+</div>
+        </main>
+    
+</body>
+</html>
